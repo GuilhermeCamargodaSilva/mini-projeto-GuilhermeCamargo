@@ -4,9 +4,9 @@ from datetime import datetime
 
 
 def limpar_categoria(categoria):
-    """
-    Limpa e padroniza o nome da categoria.
-    """
+    
+    # Faz a limpeza e padroniza o nome da categoria.
+   
 
     if categoria.strip() == "":
         return "sem categoria"
@@ -20,10 +20,10 @@ def limpar_categoria(categoria):
 
 
 def converter_data(data):
-    """
-    Converte a data do formato original
-    para o formato brasileiro.
-    """
+    
+    # Convertendo a data do formato original  para o formato brasileiro.
+   
+    
 
     if data.strip() == "":
         return ""
@@ -60,7 +60,7 @@ def tratar_produtos():
 
             total_produtos += 1
 
-            # Verifica categoria vazia
+            # Verificação categoria vazia
             if linha["product_category_name"].strip() == "":
                 categorias_corrigidas += 1
 
@@ -80,8 +80,7 @@ def tratar_produtos():
                 if linha[medida].strip() == "":
 
                     # Optei por substituir os valores vazios por 0.
-                    # Assim o registro não precisa ser descartado
-                    # e continua disponível para futuras análises.
+                    # Assim o registro não precisa ser descartado e continua disponível para futuras análises.
                     linha[medida] = "0"
 
                     dimensoes_corrigidas += 1
