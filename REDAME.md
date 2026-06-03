@@ -72,16 +72,12 @@ Ao final da execução são apresentados:
 
 ## Estrutura do Projeto
 
-```text
 projeto_olist/
 │
 ├── main.py
 ├── funcoes.py
 ├── README.md
-├── .gitignore
-├── olist_products_dataset.csv
-└── olist_orders_dataset.csv
-```
+└── .gitignore
 
 ---
 
